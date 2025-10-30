@@ -6,7 +6,7 @@
 - `convert_to_graph_tool.py` + `connected_components.py`: Find connected components (or anything [graph-tool](https://graph-tool.skewed.de/static/docs/stable/quickstart.html#quickstart) can do)
 
 ## Required downloads
-From [Zenodo](https://zenodo.org/records/11199459) download `cath_large.npy` and `cath_large_metadata.npy` to the `ref` folder. This is for searching against the CATH database. There are 500,328 domains in the dataset. Their metadata can be found at `ref/cath_embedding_metadata.tsv` in this repo.
+From [Zenodo](https://zenodo.org/records/11199459) download `cath_large.npy` and `cath_large_metadata.npy` to the `ref` folder. This is for searching against the CATH database. There are 500,328 domains in the dataset. Their metadata (CATH classification, useful for intepreting results) can be found at `ref/cath_embedding_metadata.tsv` in this repo. If you would like the sequences, you can also download `cath-domain-seqs-large.fa`.
 
 From [Figshare](https://figshare.com/s/e414d6a52fd471d86d69?file=49181533) download `tm_vec_cath_model.ckpt` and `tm_vec_cath_model_params.json` to the `ref` folder. This is the pretrained model for embedding new sequences.
 
